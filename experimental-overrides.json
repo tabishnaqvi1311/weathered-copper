@@ -1,0 +1,29 @@
+{
+    "experimental.theme_overrides": {
+        "background.appearance": "blurred",
+        "background": "#2A2A2CCC",
+        "panel.background": "#2A2A2C80",
+        "editor.background": "#1E1E2121",
+        "tab_bar.background": "#2A2A2C40",
+        "terminal.background": "#2A2A2C00",
+        "toolbar.background": "#2A2A2C60",
+        "tab.inactive_background": "#4A4A4C20",
+        "tab.active_background": "#1E1E2080",
+        "border": "#4A4A4C00",
+        "status_bar.background": "#2A2A2CCC",
+        "title_bar.background": "#2A2A2CCC",
+        "border.variant": "#4A4A4C00",
+        "scrollbar.track.background": "#4A4A4C50",
+        "scrollbar.track.border": "#4A4A4C00",
+        "scrollbar.thumb.background": "#52A58A80",
+        "scrollbar.thumb.border": "#4A4A4C00",
+        "elevated_surface.background": "#2A2A2C80",
+        "surface.background": "#3A3A3C80",
+        "editor.active_line_number": "#C4A147cc",
+        "editor.gutter.background": "#1E1E2121",
+        "editor.indent_guide": "#4A4A4C20",
+        "editor.indent_guide_active": "#52A58A80",
+        "editor.line_number": "#808080",
+        "editor.active_line.background": "#2A2A2C40"
+    }
+}
